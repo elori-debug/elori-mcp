@@ -1,5 +1,7 @@
 # Elori MCP — connection and listing guide
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-elori-debug-elori-mcp-543cc83d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-elori-debug-elori-mcp-543cc83d)
+
 Elori helps consultants, sales professionals and small-business teams manage their sales pipeline and meeting workflows. Its hosted MCP server exposes a reviewed action catalog to compatible AI clients, with the user's existing Elori permissions.
 
 **Endpoint:** https://elori.app/mcp  
